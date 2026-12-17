@@ -49,7 +49,7 @@ window.PAGE_INVITATION = { "guest": "បង ហ៊ន គីមហាន", "auto
           } else if (fromCover && elapsed < transition + 1500) {
             position = target;
           } else {
-            position += 55 * delta / 1000;
+            position += 80 * delta / 1000;
           }
           window.scrollTo(0, Math.min(position, maximum));
           if (position >= maximum - 1 && elapsed >= transition) { pause(true); return; }
